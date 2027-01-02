@@ -1,0 +1,49 @@
+// Renk Paleti (Lawe Hukuk Temasi)
+$color-primary: #1a2433;      // Koyu Lacivert
+$color-accent: #b68c5a;       // Altin / Bronz Vurgu
+$color-accent-hover: #9c7546;
+$color-bg-light: #f8f7f5;     // Acik Krem Zemin
+$color-white: #ffffff;
+$color-text-dark: #2c3542;
+$color-text-muted: #6c7582;
+$color-border: #e5e2dc;
+
+// Tipografi
+$font-main: 'Plus Jakarta Sans', sans-serif;
+
+// Responsive Breakpoints
+$bp-xl: 1200px;
+$bp-lg: 992px;
+$bp-md: 768px;
+$bp-sm: 576px;
+
+// Mixins
+@mixin responsive($breakpoint) {
+  @if $breakpoint == xl {
+    @media (max-width: $bp-xl) { @content; }
+  } @else if $breakpoint == lg {
+    @media (max-width: $bp-lg) { @content; }
+  } @else if $breakpoint == md {
+    @media (max-width: $bp-md) { @content; }
+  } @else if $breakpoint == sm {
+    @media (max-width: $bp-sm) { @content; }
+  }
+}
+
+@mixin flex-center($justify: center, $align: center, $gap: 0) {
+  display: flex;
+  justify-content: $justify;
+  align-items: $align;
+  gap: $gap;
+}
+
+@mixin container {
+  width: 100%;
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+@mixin transition($prop: all, $duration: 0.3s) {
+  transition: $prop $duration ease-in-out;
+}
