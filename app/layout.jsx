@@ -1,10 +1,13 @@
-import '../styles/main.css';
-import Header from '@/components/Header';
-import Footer from '@/components/Footer';
+import "../styles/main.css";
+import Header from "@/components/Header";
+import Footer from "@/components/Footer";
 
 export const metadata = {
-  title: 'Lawe | Law Firm & Attorneys',
-  description: 'Lawe Hukuk Burosu Next.js Sablonu',
+  title: "LAWE | Law & Attorneys",
+  description: "Lawe Hukuk Burosu Next.js Sablonu",
+  icons: {
+    icon: "/favicon.png",
+  },
 };
 
 export default function RootLayout({ children }) {
